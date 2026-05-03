@@ -1,0 +1,190 @@
+# ============================================================
+# OrCAD Capture
+# ============================================================
+*.DBK
+*.dbk
+*.OBK
+*.obk
+
+# OrCAD Capture auto-save & temp
+*.tmp
+*.TMP
+*.bak
+*.BAK
+Capture.ini
+*.log
+
+# OrCAD PSpice simulation output
+*.dat
+*.DAT
+*.out
+*.OUT
+*.sim
+*.SIM
+
+# ============================================================
+# Allegro PCB Editor
+# ============================================================
+
+# Auto-save & backup
+*.SAV
+*.sav
+*.jrl
+*.JRL
+*.tag
+*.TAG
+*.bck
+*.BCK
+
+# Allegro lock files
+*.lck
+*.LCK
+*.DSNlck
+
+# Allegro log & report output
+*.log
+*.LOG
+allegro.jrl
+spb.log
+*.val
+
+# Allegro DRC output (results, not rules)
+*.drc
+*.DRC
+
+# Allegro extract/probe files
+*.ext
+*.EXT
+*.pro
+*.PRO
+
+# Allegro temporary & scratch
+*.geo
+*.GEO
+*.cal
+*.CAL
+*.mdd
+*.MDD
+*.sim
+*.SIM
+
+# SigXplorer topology
+*.top
+*.TOP
+topology.log
+
+# ============================================================
+# C / MCU Firmware
+# ============================================================
+
+# Object files
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.out
+
+# Compiled libraries
+*.a
+*.la
+*.lo
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Debug
+*.suo
+*.user
+*.ncb
+*.aps
+
+# CMake build
+build/
+cmake-build*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+!firmware/**/Makefile
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Keil MDK
+*.uvguix.*
+*.scvd
+JLinkLog.txt
+JLink*
+
+# STM32CubeIDE / STM32CubeMX
+*.ioc.bak
+*.mxproject
+Drivers/
+Middlewares/
+
+# ============================================================
+# Manufacturing outputs (generated, not source)
+# ============================================================
+output/gerber/*
+output/drill/*
+output/assembly/*
+output/step/*
+output/bom/*
+
+# Gerber files
+*.gbr
+*.GBR
+*.art
+*.ART
+*.gto
+*.gtl
+*.gts
+*.gbs
+*.gtp
+*.gbp
+*.gko
+*.gm1
+*.gm2
+
+# NC Drill
+*.drl
+*.DRL
+*.tap
+*.TAP
+*.rou
+*.ROU
+
+# IPC-2581
+*.ipc2581
+*.cvg
+
+# Assembly drawings
+*.pdf
+
+# ============================================================
+# Claude Code
+# ============================================================
+CLAUDE.md
+.claude/
+
+# ============================================================
+# OS & Editor
+# ============================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
